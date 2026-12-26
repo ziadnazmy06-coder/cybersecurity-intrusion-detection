@@ -8,7 +8,7 @@ An end-to-end machine learning pipeline for detecting network intrusions from se
 
 ## Features
 
-- **End-to-End Data Science Pipeline:** Missing-value imputation, duplicate checks, outlier filtering/inspection, correlation heatmaps, and Chi-Square (`chi2`) feature ranking in `intrusion_data (1) (1).ipynb`.
+- **End-to-End Data Science Pipeline:** Missing-value imputation, duplicate checks, outlier filtering/inspection, correlation heatmaps, and Chi-Square (`chi2`) feature ranking in `intrusion_detection.ipynb`.
 - **Engineered Security Telemetry:** Derives `high_failed_logins` (brute-force indicator) and `packet_to_duration_ratio` (traffic burst density) from raw session metrics.
 - **Multi-Model Evaluation:** Trains and compares **Decision Tree**, **Gaussian Naive Bayes**, **Logistic Regression**, and **Linear SVM (`LinearSVC`)** on a 70/30 split (`2,862` held-out test sessions).
 - **Dark-Mode Desktop Console (`IDS Threat Monitor`):**
@@ -30,7 +30,7 @@ cd cybersecurity-intrusion-detection
 pip install -r requirements.txt
 ```
 
-Open `intrusion_data (1) (1).ipynb` in Jupyter or VS Code and select **Run All**. Executing the final cell launches the **IDS Threat Monitor** desktop window.
+Open `intrusion_detection.ipynb` in Jupyter or VS Code and select **Run All**. Executing the final cell launches the **IDS Threat Monitor** desktop window.
 
 ---
 
@@ -115,7 +115,7 @@ The test suite verifies dataset schema and row counts (`9,537 × 11`), train/tes
 ├── docs/screenshots/                  # Screenshots of the IDS Threat Monitor GUI
 ├── tests/test_pipeline.py             # Dataset, preprocessing, model & scenario tests
 ├── cybersecurity_intrusion_data.csv   # Network intrusion dataset (9,537 × 11)
-├── intrusion_data (1) (1).ipynb       # Full ML pipeline + IDS Threat Monitor GUI
+├── intrusion_detection.ipynb          # Full ML pipeline + IDS Threat Monitor GUI
 ├── requirements.txt                   # Runtime dependencies
 ├── requirements-dev.txt               # Runtime + pytest dependencies
 ├── .gitignore                         # Ignored cache, venv, and OS files
